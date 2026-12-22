@@ -13,15 +13,14 @@ cd immersion-learning-tools
 | Folder | What |
 | --- | --- |
 | `freegaku/` | Chrome extension + web player for mining Anki cards from YouTube and Netflix |
-| `mineki/` | Personal iOS app for offline Anki vocabulary card creation (private) |
+| `mineki/` | Personal iOS app for offline Anki vocabulary card creation |
 | `immersionkit-mining-ext/` | Chrome extension to mine ImmersionKit example sentences to Anki |
 | `4989/` | Searchable *4989* Japanese podcast corpus (`4989.c-ehrlich.dev`) |
 | `thaidict/` | Volubilis Thai–English dictionary builder for Yomitan |
 | `vocab-learn-order-t3/` | Japanese vocabulary learning-order tool (`vocab.c-ehrlich.dev`) |
 | `screenshots/` | Project screenshots used in this README |
 
-`mineki` is private; the other repos are public. See [`AGENTS.md`](AGENTS.md) for how
-agents should work across them.
+See [`AGENTS.md`](AGENTS.md) for how agents should work across these repos.
 
 ---
 
@@ -38,7 +37,7 @@ audio, a screenshot, text, and a source link to the latest Yomitan-created Anki 
 
 ---
 
-### 2. [mineki](https://github.com/c-ehrlich/mineki) *(private)*
+### 2. [mineki](https://github.com/c-ehrlich/mineki)
 
 Personal **iOS app** for creating Anki vocabulary cards offline and sending them directly
 to AnkiMobile. Supports Thai, Japanese, and English, with photo capture and Apple Image

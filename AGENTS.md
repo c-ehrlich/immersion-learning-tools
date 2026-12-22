@@ -12,7 +12,7 @@ gitignored here; each has its own git history, branches, and remotes. If one is 
 run `./setup.sh`. Commit inside the child repo, not in this one.
 
 - `freegaku` (TypeScript, pnpm/Turborepo monorepo, Chrome MV3 extension + GitHub Pages web video player for YouTube/Netflix Anki mining with Yomitan): `./freegaku`. Public, default branch `main`. Read `SPEC.md` and `CONTEXT.md` first.
-- `mineki` (Swift/SwiftUI iOS app for offline Anki vocabulary card creation with AnkiMobile delivery, Thai/Japanese/English dictionaries, sentence/word recording, translation, and optional Cloudflare Worker word audio): `./mineki`. Private, default branch `main`. Read its `AGENTS.md` first.
+- `mineki` (Swift/SwiftUI iOS app for offline Anki vocabulary card creation with AnkiMobile delivery, Thai/Japanese/English dictionaries, sentence/word recording, translation, and optional Cloudflare Worker word audio): `./mineki`. Public, default branch `main`. Read its `AGENTS.md` first.
 - `immersionkit-mining-ext` (TypeScript/Vite Chrome extension adding an "Add to latest Anki card" action to ImmersionKit via AnkiConnect): `./immersionkit-mining-ext`. Public, default branch `main`. Read its `AGENTS.md` first.
 - `4989` (TypeScript, pnpm/Turborepo monorepo + Python corpus pipeline; searchable *4989* Japanese podcast corpus at `4989.c-ehrlich.dev` with Freegaku/Anki transcript card capture): `./4989`. Public, default branch `main`.
 - `thaidict` (Python stdlib builder converting the Volubilis Thai–English dictionary into an importable Yomitan dictionary archive): `./thaidict`. Public, default branch `main`.

@@ -55,7 +55,7 @@ done < repos.txt
 if (( ${#failed[@]} )); then
   echo
   echo "Failed: ${failed[*]}" >&2
-  echo "Note: mineki is private — check you have access and are logged in (gh auth login)." >&2
+  echo "Check your network connection and GitHub credentials (gh auth login)." >&2
   exit 1
 fi
 echo
