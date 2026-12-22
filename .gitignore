@@ -1,0 +1,12 @@
+# Child repos: cloned by ./setup.sh, each has its own git history
+/freegaku/
+/mineki/
+/immersionkit-mining-ext/
+/4989/
+/thaidict/
+/vocab-learn-order-t3/
+
+# Scratch output
+*.log
+.DS_Store
+.env

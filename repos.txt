@@ -1,0 +1,8 @@
+# Child repos cloned by ./setup.sh into this folder (all gitignored).
+# Format: <dir> <github repo> <branch>
+freegaku                c-ehrlich/freegaku                main
+mineki                  c-ehrlich/mineki                  main
+immersionkit-mining-ext c-ehrlich/immersionkit-mining-ext main
+4989                    c-ehrlich/4989                    main
+thaidict                c-ehrlich/thaidict                main
+vocab-learn-order-t3    c-ehrlich/vocab-learn-order-t3    main

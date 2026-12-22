@@ -1,0 +1,2 @@
+# Agents append to this file from parallel branches; keep both sides instead of conflicting.
+AGENTS-PAPERCUTS.md merge=union
